@@ -1,0 +1,12 @@
+# rasters and large intermediates (re-download from sources in README)
+data/dem/*.tif
+data/worldcover_*.tif
+data/*mosaic.tif
+data/slope.tif
+data/built10m.tif
+data/water10m.tif
+data/*.pkl
+data/20240729173*.png
+pdf-qa/
+__pycache__/
+.DS_Store

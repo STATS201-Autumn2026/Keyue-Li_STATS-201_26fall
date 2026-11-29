@@ -1,0 +1,3 @@
+model,AUC,PR_AUC,n_folds
+Logistic,0.86,0.197,10
+GradBoost,0.912,0.49,10
