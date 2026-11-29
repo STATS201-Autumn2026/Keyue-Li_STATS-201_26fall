@@ -26,7 +26,7 @@ H2 = ParagraphStyle("H2", parent=styles["Heading2"], fontName="Times-BoldItalic"
                     keepWithNext=1)
 CAP = ParagraphStyle("Cap", parent=styles["Normal"], fontName="Times-Italic", fontSize=8,
                      leading=10.5, textColor=HexColor("#555555"), spaceBefore=3, spaceAfter=4)
-META = ParagraphStyle("Meta", parent=BODY, fontSize=8.8, leading=11.5)
+META = ParagraphStyle("Meta", parent=BODY, fontSize=8.3, leading=10.6)
 REF = ParagraphStyle("Ref", parent=BODY, fontSize=9.5, leading=13, leftIndent=18, firstLineIndent=-18)
 
 def P(t, s=BODY): return Paragraph(t, s)
@@ -52,7 +52,7 @@ story.append(P("Which 1-km grid cells in Beijing are most prone to urban pluvial
 story.append(P("The intended users are municipal flood-control planners allocating a limited remediation budget across thousands of candidate sites. Urban flooding is among the most damaging climate risks for Chinese megacities: the July 2012 \u201c7\u00b721\u201d storm killed 79 people in Beijing, and underpass flooding recurs every summer monsoon. Since 2022, the Beijing Water Authority has published flood-risk maps listing 139 typical historic flood points, 244 sunken underpasses, and 64 model-simulated risk points, but only as image files, never as reusable structured data."))
 story.append(P("Closest work and contribution", H2))
 story.append(P("The closest work is a recent PeerJ study mapping flood susceptibility in Beijing with machine learning on field-sampled points. Three gaps remain: labels come from sampling rather than government-confirmed records; predictions are not validated against any independent official benchmark; and no causal component evaluates remediation policy. This project contributes: (1) the first digitized, geocoded, openly reusable dataset of the official flood-point records (139/139 points geocoded, plus the independent 64-point simulated-risk list); (2) a 1-km grid model trained on open terrain, land-cover, road-network and underpass features with leave-one-district-out spatial cross-validation; (3) validation against the authority's simulation-based risk list, never used in training; (4) a staggered difference-in-differences design (Callaway\u2013Sant'Anna) for the causal effect of remediation."))
-story.append(KeepTogether([fig(FIG / "risk_continuous_map_en.png", w=6.2*cm, h=6.2*cm),
+story.append(KeepTogether([fig(FIG / "risk_continuous_map_en.png", w=5.9*cm, h=5.9*cm),
     P("<b>Figure 1.</b> Predicted urban flood risk in Beijing (1-km grid, 18,187 cells; final GBM). Warmer = higher predicted probability of containing a government-confirmed flood point; power-law color stretch (gamma = 0.3). Data: Copernicus GLO-90 DEM, ESA WorldCover 2021, OpenStreetMap; labels: Beijing Water Authority flood-risk map (2022).", CAP)]))
 story.append(PageBreak())
 
