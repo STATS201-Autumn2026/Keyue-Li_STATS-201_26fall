@@ -125,7 +125,7 @@ refs = [
     "ESA WorldCover (2021). <i>10 m global land-cover map</i>. esa-worldcover.org.",
     "Copernicus GLO-90 digital elevation model. European Space Agency.",
     "OpenStreetMap contributors (2026). Roads and tunnels extract for Beijing. openstreetmap.org, ODbL.",
-    "[To add: full citation of the PeerJ Beijing flood-susceptibility study.]",
+    "Tang, Y. (2026). A spatially interpretable machine learning framework for urban waterlogging risk mapping in Beijing. <i>PeerJ, 14</i>, e20977. https://doi.org/10.7717/peerj.20977.",
 ]
 for r in refs:
     story.append(P(r, REF))

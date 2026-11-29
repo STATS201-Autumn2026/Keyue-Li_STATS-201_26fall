@@ -1,32 +1,32 @@
 <mxfile host="app.diagrams.net" agent="Kimi Work" version="24.0.0">
   <diagram id="cheatsheet" name="Scientific communication diagram">
-    <mxGraphModel dx="1150" height="680" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="700" math="0" shadow="0">
+    <mxGraphModel dx="1150" height="680" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="740" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
 
-        <mxCell id="q" value="&lt;b&gt;QUESTION&lt;/b&gt;&lt;br&gt;&lt;br&gt;Which 1-km cells in Beijing are most flood-prone? Did remediation causally reduce re-flooding at treated sites?" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#dae8fc;strokeColor=#4C72B0;fontSize=12;align=center;verticalAlign=top;spacingTop=8;" vertex="1" parent="1">
-          <mxGeometry x="20" y="40" width="320" height="180" as="geometry" />
+        <mxCell id="q" value="&lt;b&gt;QUESTION&lt;/b&gt;&lt;br&gt;&lt;br&gt;Which 1-km cells in Beijing are most flood-prone? Did remediation causally reduce re-flooding at treated sites?" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#dae8fc;strokeColor=#4C72B0;fontSize=11;align=center;verticalAlign=top;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="40" width="320" height="210" as="geometry" />
         </mxCell>
 
-        <mxCell id="d" value="&lt;b&gt;DATA &amp;amp; MEASUREMENT&lt;/b&gt;&lt;br&gt;&lt;br&gt;Unit: 1-km grid cell (n = 18,187)&lt;br&gt;Label: 139 official flood points from the Water Authority map (2022 ed.)&lt;br&gt;Features: DEM, WorldCover, OSM roads and underpasses&lt;br&gt;Validation: 64 official simulated risk points, never used in training" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d5e8d4;strokeColor=#55A868;fontSize=12;align=center;verticalAlign=top;spacingTop=8;" vertex="1" parent="1">
-          <mxGeometry x="400" y="40" width="340" height="180" as="geometry" />
+        <mxCell id="d" value="&lt;b&gt;DATA &amp;amp; MEASUREMENT&lt;/b&gt;&lt;br&gt;&lt;br&gt;Unit: 1-km grid cell (n = 18,187)&lt;br&gt;Label: 139 official flood points from the Water Authority map (2022 ed.)&lt;br&gt;Features: DEM, WorldCover, OSM roads and underpasses&lt;br&gt;Validation: 64 official simulated risk points, never used in training" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d5e8d4;strokeColor=#55A868;fontSize=11;align=center;verticalAlign=top;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="400" y="40" width="340" height="210" as="geometry" />
         </mxCell>
 
-        <mxCell id="m" value="&lt;b&gt;METHOD&lt;/b&gt;&lt;br&gt;&lt;br&gt;GBM vs logistic baseline (13 features)&lt;br&gt;Rare positives (0.5%): model selection on PR-AUC&lt;br&gt;Causal design: staggered DiD (Callaway &amp;amp; Sant'Anna 2021)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#e1d5e7;strokeColor=#8172B3;fontSize=12;align=center;verticalAlign=top;spacingTop=8;" vertex="1" parent="1">
-          <mxGeometry x="800" y="40" width="330" height="180" as="geometry" />
+        <mxCell id="m" value="&lt;b&gt;METHOD&lt;/b&gt;&lt;br&gt;&lt;br&gt;GBM vs logistic baseline (13 features)&lt;br&gt;Rare positives (0.5%): model selection on PR-AUC&lt;br&gt;Causal design: staggered DiD (Callaway &amp;amp; Sant'Anna 2021)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#e1d5e7;strokeColor=#8172B3;fontSize=11;align=center;verticalAlign=top;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="800" y="40" width="330" height="210" as="geometry" />
         </mxCell>
 
-        <mxCell id="e" value="&lt;b&gt;EVALUATION&lt;/b&gt;&lt;br&gt;&lt;br&gt;Leave-one-district-out CV (10 folds): tests spatial generalization, not random splits&lt;br&gt;External check: Mann-Whitney U on the 64 official simulated risk points" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#f8cecc;strokeColor=#C44E52;fontSize=12;align=center;verticalAlign=top;spacingTop=8;" vertex="1" parent="1">
-          <mxGeometry x="800" y="330" width="330" height="180" as="geometry" />
+        <mxCell id="e" value="&lt;b&gt;EVALUATION&lt;/b&gt;&lt;br&gt;&lt;br&gt;Leave-one-district-out CV (10 folds): tests spatial generalization, not random splits&lt;br&gt;External check: Mann-Whitney U on the 64 official simulated risk points" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#f8cecc;strokeColor=#C44E52;fontSize=11;align=center;verticalAlign=top;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="800" y="360" width="330" height="210" as="geometry" />
         </mxCell>
 
-        <mxCell id="v" value="&lt;b&gt;EVIDENCE&lt;/b&gt;&lt;br&gt;&lt;br&gt;GBM AUC 0.912 / PR-AUC 0.490 vs logistic 0.860 / 0.197&lt;br&gt;Official risk cells: mean risk 0.742 vs background 0.001 (p = 3.8e-30)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#ffe6cc;strokeColor=#DD8452;fontSize=12;align=center;verticalAlign=top;spacingTop=8;" vertex="1" parent="1">
-          <mxGeometry x="400" y="330" width="340" height="180" as="geometry" />
+        <mxCell id="v" value="&lt;b&gt;EVIDENCE&lt;/b&gt;&lt;br&gt;&lt;br&gt;GBM AUC 0.912 / PR-AUC 0.490 vs logistic 0.860 / 0.197&lt;br&gt;Official risk cells: mean risk 0.742 vs background 0.001 (p = 3.8e-30)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#ffe6cc;strokeColor=#DD8452;fontSize=11;align=center;verticalAlign=top;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="400" y="360" width="340" height="210" as="geometry" />
         </mxCell>
 
-        <mxCell id="r" value="&lt;b&gt;REVISION&lt;/b&gt;&lt;br&gt;&lt;br&gt;Media-compiled labels replaced by the official ledger (3x positives)&lt;br&gt;Road-network features added: AUC 0.844 -&amp;gt; 0.912" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d0e8e4;strokeColor=#64B5AC;fontSize=12;align=center;verticalAlign=top;spacingTop=8;" vertex="1" parent="1">
-          <mxGeometry x="20" y="330" width="320" height="180" as="geometry" />
+        <mxCell id="r" value="&lt;b&gt;REVISION&lt;/b&gt;&lt;br&gt;&lt;br&gt;Media-compiled labels replaced by the official ledger (3x positives)&lt;br&gt;Road-network features added: AUC 0.844 -&amp;gt; 0.912" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d0e8e4;strokeColor=#64B5AC;fontSize=11;align=center;verticalAlign=top;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="360" width="320" height="210" as="geometry" />
         </mxCell>
 
         <mxCell id="a1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#555555;endArrow=block;endFill=1;" edge="1" parent="1" source="q" target="d"><mxGeometry relative="1" as="geometry" /></mxCell>
@@ -36,11 +36,11 @@
         <mxCell id="a5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#555555;endArrow=block;endFill=1;" edge="1" parent="1" source="v" target="r"><mxGeometry relative="1" as="geometry" /></mxCell>
         <mxCell id="a6" value="if validation fails: fix label coverage / features" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#C44E52;dashed=1;dashPattern=5 3;endArrow=block;endFill=1;fontColor=#C44E52;fontStyle=2;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="e" target="d"><mxGeometry relative="1" as="geometry" /></mxCell>
 
-        <mxCell id="n1" value="&lt;b&gt;KEY ASSUMPTION&lt;/b&gt;&lt;br&gt;The official list represents the true spatial distribution of flood-prone locations." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#fff2cc;strokeColor=#C9A227;fontSize=12;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
-          <mxGeometry x="20" y="560" width="660" height="80" as="geometry" />
+        <mxCell id="n1" value="&lt;b&gt;KEY ASSUMPTION&lt;/b&gt;&lt;br&gt;The official list represents the true spatial distribution of flood-prone locations." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#fff2cc;strokeColor=#C9A227;fontSize=11;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="610" width="660" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="n2" value="&lt;b&gt;COMPARISONS&lt;/b&gt;&lt;br&gt;Logistic vs GBM &amp;#183; predicted risk vs official 64 simulated risk points" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#e8f0e9;strokeColor=#55A868;fontSize=12;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
-          <mxGeometry x="720" y="560" width="410" height="80" as="geometry" />
+        <mxCell id="n2" value="&lt;b&gt;COMPARISONS&lt;/b&gt;&lt;br&gt;Logistic vs GBM &amp;#183; predicted risk vs official 64 simulated risk points" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#e8f0e9;strokeColor=#55A868;fontSize=11;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="720" y="610" width="410" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

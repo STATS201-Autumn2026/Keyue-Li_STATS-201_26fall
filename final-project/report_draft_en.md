@@ -107,7 +107,7 @@ The causal outcome is "disappearance from subsequent official lists," but monito
 - ESA WorldCover (2021). 10 m global land-cover map. esa-worldcover.org.
 - Copernicus GLO-90 digital elevation model. European Space Agency.
 - OpenStreetMap contributors (2026). Roads and tunnels extract for Beijing. openstreetmap.org, ODbL.
-- [To add: full citation of the PeerJ Beijing flood-susceptibility study.]
+- Tang, Y. (2026). A spatially interpretable machine learning framework for urban waterlogging risk mapping in Beijing. *PeerJ, 14*, e20977. https://doi.org/10.7717/peerj.20977. [Springer reference list](kimi-cite://web?url=https%3A%2F%2Flink.springer.com%2Farticle%2F10.1007%2Fs10708-026-11692-7&text=A%20spatially%20interpretable%20machine%20learning%20framework%20for%20urban%20waterlogging%20risk%20mapping%20in%20Beijing "citation")
 
 ## Disclaimer
 
