@@ -43,7 +43,7 @@ story.append(Spacer(1, 6))
 story.append(P("<b>Acknowledgements.</b> [To fill: credit workshop feedback; obtain permission before naming anyone.]", META))
 story.append(P("<b>Team Contribution Statement.</b> G.G., K.L., and Y.Z. jointly formulated the research question (Conceptualization). K.L. collected and processed the geospatial data, built the grid features and models, ran the validation, and produced the figures (Data curation, Methodology, Software, Validation, Visualization). G.G. and Y.Z. collected news reports and the official flood-point records and drafted the report (Data curation, Writing). All authors interpreted the findings, revised the report, and approved the submission.", META))
 story.append(P("<b>Academic Integrity Pledge.</b> \u201cWe affirm that we produced and verified this work, credited all sources and contributions, and followed the course requirements for academic integrity, AI use, and data use.\u201d", META))
-story.append(P("<b>GitHub \u00b7 course organization.</b> https://github.com/STATS201-Autumn2026/Keyue-Li_STATS-201_26fall/tree/main/final-project \u00b7 [commit to fill after push]", META))
+story.append(P("<b>GitHub \u00b7 course organization.</b> https://github.com/STATS201-Autumn2026/Keyue-Li_STATS-201_26fall/tree/main/final-project \u00b7 commit c4f7668", META))
 story.append(P("<b>Hugging Face \u00b7 course organization.</b> https://huggingface.co/datasets/DKU-STATS201-Autumn2026/Keyue_final \u00b7 revision 29e351c", META))
 
 story.append(P("1. Question and contribution", H1))
@@ -135,7 +135,7 @@ story.append(P("This is a course project. Predictions are grid-level susceptibil
 
 story.append(P("Responsible AI and Open Science statement", H1))
 story.append(P("<b>Responsible AI and data governance.</b> Project-specific risk: a public risk map can stigmatize neighborhoods flagged as high-risk (property values, insurance). Mitigation: we report grid-level rankings only, avoid address-level disclosure, and state the label's central-city coverage limit wherever the map is shown. All data are public; OSM data under ODbL; official lists are government-published information. No personal data are involved."))
-story.append(P("<b>Open Science and reproducibility.</b> Code and data versions: GitHub [commit to fill after push], Hugging Face dataset revision 29e351c. Rerun: pip install -r requirements.txt, then python build_grid_features.py &amp;&amp; python merge_osm_features_v1.py &amp;&amp; python merge_road_features.py &amp;&amp; python train_model.py reproduces data/model_metrics.csv and all figures; expected headline output is GBM AUC 0.912, PR-AUC 0.490, and validation p \u2248 4e-30."))
+story.append(P("<b>Open Science and reproducibility.</b> Code and data versions: GitHub commit c4f7668, Hugging Face dataset revision 29e351c. Rerun: pip install -r requirements.txt, then python build_grid_features.py &amp;&amp; python merge_osm_features_v1.py &amp;&amp; python merge_road_features.py &amp;&amp; python train_model.py reproduces data/model_metrics.csv and all figures; expected headline output is GBM AUC 0.912, PR-AUC 0.490, and validation p \u2248 4e-30."))
 story.append(P("<b>GenAI Use Statement.</b> [Course default is Human-Only. If the instructor authorizes use, state tool/model, dates, purposes, what was incorporated or rejected, and the human verification performed. To confirm before submission.]"))
 story.append(PageBreak())
 
