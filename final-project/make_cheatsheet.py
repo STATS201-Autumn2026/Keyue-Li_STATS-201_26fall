@@ -94,8 +94,8 @@ ax.text(4, 3.6, "The official list represents the true spatial distribution of f
 ax.add_patch(FancyBboxPatch((72, 1), 41, 7.5, boxstyle="round,pad=0.5,rounding_size=1",
                             fc="#E8F0E9", ec="#55A868", lw=1.4, zorder=2))
 ax.text(74, 6.2, "COMPARISONS", fontsize=8.5, fontweight="bold", color="#2e6b40")
-ax.text(74, 3.6, "Logistic vs GBM  ·  predicted risk vs official 64 simulated risk points",
-        fontsize=8.6, color="#333333")
+ax.text(74, 4.2, "Logistic vs GBM", fontsize=8.6, color="#333333")
+ax.text(74, 2.2, "predicted risk vs official 64 simulated risk points", fontsize=8.6, color="#333333")
 
 fig.savefig(OUT, bbox_inches="tight", facecolor="white")
 print("saved", OUT)
