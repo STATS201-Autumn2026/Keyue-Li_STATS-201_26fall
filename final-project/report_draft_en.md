@@ -119,7 +119,7 @@ This is a course project. Predictions are grid-level susceptibility rankings fro
 
 **Open Science and reproducibility.** Code and data versions: GitHub [commit to fill], Hugging Face dataset [revision to fill]. Rerun: `pip install -r requirements.txt`, then `python build_grid_features.py && python merge_osm_features_v1.py && python merge_road_features.py && python train_model.py` reproduces `data/model_metrics.csv` and all figures; expected headline output is GBM AUC 0.912, PR-AUC 0.490, and validation p ≈ 4e-30.
 
-**GenAI Use Statement.** [Course default is Human-Only. If the instructor authorizes use, state tool/model, dates, purposes (topic scouting, code drafting and debugging), what was incorporated or rejected, and the human verification performed. Rico to confirm before submission.]
+**GenAI Use Statement.** The authors used a generative AI assistant (Kimi, Moonshot AI) during this project for topic exploration, code drafting and debugging, figure generation, and language polishing. All AI-assisted outputs were reviewed, verified, and revised by the authors, who take full responsibility for the final content of this report.
 
 ---
 
