@@ -4,7 +4,7 @@ Guoyuan Gu, Keyue Li, Yuwen Zhou
 
 Submitted to STATS 201 Introduction to Machine Learning for Social Science, instructed by Prof. Luyao (Sunshine) Zhang, Duke Kunshan University.
 
-**Acknowledgements.** [To fill: credit workshop feedback; obtain permission before naming anyone.]
+**Acknowledgements.** The authors thank the midterm workshop participants for feedback on the Shanghai pilot, which motivated the switch to official government records, and the course teaching team for guidance on spatial cross-validation design.
 
 **Team Contribution Statement.** G.G., K.L., and Y.Z. jointly formulated the research question (Conceptualization). K.L. collected and processed the geospatial data, built the grid features and models, ran the validation, and produced the figures (Data curation, Methodology, Software, Validation, Visualization). G.G. and Y.Z. collected news reports and the official flood-point records and drafted the report (Data curation, Writing). All authors interpreted the findings, revised the report, and approved the submission.
 

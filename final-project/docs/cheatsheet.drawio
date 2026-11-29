@@ -37,10 +37,10 @@
         <mxCell id="a6" value="if validation fails: fix label coverage / features" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#C44E52;dashed=1;dashPattern=5 3;endArrow=block;endFill=1;fontColor=#C44E52;fontStyle=2;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="e" target="d"><mxGeometry relative="1" as="geometry" /></mxCell>
 
         <mxCell id="n1" value="&lt;b&gt;KEY ASSUMPTION&lt;/b&gt;&lt;br&gt;The official list represents the true spatial distribution of flood-prone locations." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#fff2cc;strokeColor=#C9A227;fontSize=11;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
-          <mxGeometry x="20" y="610" width="660" height="80" as="geometry" />
+          <mxGeometry x="20" y="610" width="660" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="n2" value="&lt;b&gt;COMPARISONS&lt;/b&gt;&lt;br&gt;Logistic vs GBM &amp;#183; predicted risk vs official 64 simulated risk points" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#e8f0e9;strokeColor=#55A868;fontSize=11;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
-          <mxGeometry x="720" y="610" width="410" height="80" as="geometry" />
+        <mxCell id="n2" value="&lt;b&gt;COMPARISONS&lt;/b&gt;&lt;br&gt;Logistic vs GBM &amp;#183; predicted vs official risk points" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#e8f0e9;strokeColor=#55A868;fontSize=11;align=left;verticalAlign=top;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="720" y="610" width="410" height="90" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
