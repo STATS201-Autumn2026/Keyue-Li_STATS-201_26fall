@@ -6,6 +6,12 @@ STATS 201 (Introduction to Machine Learning for Social Science, Duke Kunshan Uni
 
 **Headline results.** GBM, leave-one-district-out CV: ROC-AUC 0.912, PR-AUC 0.490 (logistic baseline: 0.860 / 0.197). Independent validation against the Water Authority's 64 simulation-based risk points (never used in training): mean predicted risk 0.742 vs 0.001 background, Mann-Whitney U p = 3.79e-30.
 
+## Project method map (Appendix A)
+
+![Appendix A project method map: question -> data -> method -> evaluation -> evidence -> revision](figures/cheatsheet_en.png)
+
+Editable source: [docs/cheatsheet.drawio](docs/cheatsheet.drawio) (open with draw.io / diagrams.net).
+
 ## Repository structure
 
 ```
