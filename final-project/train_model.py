@@ -27,11 +27,16 @@ grid_u = grid.to_crs(UTM)
 j = gpd.sjoin(evg[["geometry"]], grid_u[["cell_id", "geometry"]], predicate="within")
 pos_ids = set(j["cell_id"])
 print("positive cells:", len(pos_ids))
-grid["y"] = grid["cell_id"].isin(pos_ids).astype(int)
+expected_y = grid["cell_id"].isin(pos_ids).astype(int)
+if "y" not in grid.columns or "near_pos" not in grid.columns:
+    raise ValueError("Run add_labels.py before train_model.py")
+assert grid["y"].astype(int).equals(expected_y), "Stored y labels are stale; rerun add_labels.py"
 
 pos_geom = grid_u[grid_u["cell_id"].isin(pos_ids)]
 buf = pos_geom.geometry.buffer(1000).union_all()
-grid["near_pos"] = grid_u.geometry.centroid.within(buf).values.astype(int)
+expected_near_pos = grid_u.geometry.centroid.within(buf).values.astype(int)
+assert (grid["near_pos"].to_numpy(dtype=int) == expected_near_pos).all(), \
+    "Stored near_pos labels are stale; rerun add_labels.py"
 
 # district column for CV
 grid["district"] = grid["name"] if "name" in grid.columns else "未知"

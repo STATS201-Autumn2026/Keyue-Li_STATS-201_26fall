@@ -8,5 +8,9 @@ data/water10m.tif
 data/*.pkl
 data/20240729173*.png
 pdf-qa/
+form_work/
+*政府信息公开申请表*.docx
+*政府公开信息表*.docx
+fill_information_request.py
 __pycache__/
 .DS_Store
