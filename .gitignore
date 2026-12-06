@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 ml4ss_results/
 *.zip
+.DS_Store
