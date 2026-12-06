@@ -24,7 +24,7 @@ Which 1-km grid cells in Beijing are most susceptible to urban pluvial flooding,
 
 Closest published work: Tang (2026) used the same 139 Beijing waterlogging points with XGBoost and spatially varying coefficients (AUC 0.913), with prediction and spatial interpretation as the endpoint. Our contribution: (1) a fully reproducible pipeline from raw sources to labels with SHA-256 manifests; (2) leave-one-district-out validation of geographic transfer; (3) independent external validation against 58 official hydrodynamic simulation risk points; (4) a pre-specified roadmap from susceptibility mapping to causal evaluation of remediation.
 
-**Project paper.** Final report PDF in the course submission; progress report at [STATS201_Progress_Report_Beijing_Flood.pdf](STATS201_Progress_Report_Beijing_Flood.pdf). **Project repository.** https://github.com/STATS201-Autumn2026/Keyue-Li_STATS-201_26fall, pinned at commit [`b300e49`](https://github.com/STATS201-Autumn2026/Keyue-Li_STATS-201_26fall/commit/b300e49f351675d395e3ca32f5c1c0d5172f5f91) (main, 2026-12-05).
+**Project paper.** [Final report PDF](STATS201_Beijing_Flood_Report.pdf) (four pages plus references, statements and Appendices A-D); progress report at [STATS201_Progress_Report_Beijing_Flood.pdf](STATS201_Progress_Report_Beijing_Flood.pdf). **Project repository.** https://github.com/STATS201-Autumn2026/Keyue-Li_STATS-201_26fall, pinned at commit [`a5a04dd`](https://github.com/STATS201-Autumn2026/Keyue-Li_STATS-201_26fall/commit/a5a04dddec15d01025354fc0e497146a926e6d96) (main, 2026-12-06).
 
 ## Data and paper
 
